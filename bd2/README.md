@@ -23,36 +23,35 @@ gcc -Wall -Wextra -o bank main.c
 
 Жишээ гаралт
 ```
-Ачаалсан данс: 3
+Achaalsan dans: 3
 
-===== ХАДГАЛАМЖИЙН ДАНС =====
-1. Данс нэмэх
-2. Бүх дансыг харах
-3. Дугаараар хайх
-4. Орлого хийх
-5. Зарлага гаргах
-6. Нийлмэл хүүгийн тооцоо
-7. Үлдэгдлээр эрэмбэлэх (их -> бага)
-0. Гарах
-Сонголт: 4
-Дансны дугаар: 1001
-Дүн (₮): 500
-Амжилттай. Шинэ үлдэгдэл: 1500500.00₮
+===== HADGALAMJIIN DANS =====
+1. Dans nemeh
+2. Buh dansig harah
+3. Dugaaraar haih
+4. Orlogo hiih
+5. Zarlaga gargah
+6. Niilmel huugiin tootsoo
+7. Uldegdleer erembeleh (ih -> baga)
+0. Garah
+Songolt: 4
+Dansni dugaar: 1001
+Dun: 500
+Amjilttai. Shine uldegdel: 1500500.00
 
-Сонголт: 6
-Дансны дугаар: 1001
-Хэдэн жилийн дараа (1-50): 5
-5 жилийн дараа: 2644393.70₮
+Songolt: 6
+Dansni dugaar: 1001
+Heden jiliin daraa (1-50): 5
+5 jiliin daraa: 2644393.70
 
-Сонголт: 7
-Дугаар       Эзэмшигч                  Үлдэгдэл   Хүү %
-1003         Номин Дорж              4800000.00   14.00
-1001         Бат-Эрдэнэ              1500500.00   12.00
-1002         Саруул Ганбат            250000.50    8.50
+Songolt: 7
+Dugaar     Ezemshigch             Uldegdel    Huu %
+1003       Nomin                4800000.00    14.00
+1001       Bat-Erdene           1500500.00    12.00
+1002       Saruul                250000.50     8.50
 
-Сонголт: 0
-Хадгаллаа. Баяртай!
-```
+Songolt: 0
+Hadgallaa. Bayartai!
 
  Шаардлага ↔ функцийн хүснэгт
 | # | Техникийн шаардлага | Хэрэгжсэн газар |
