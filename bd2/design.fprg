@@ -1,0 +1,103 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="design"/>
+        <attribute name="authors" value="HUAWEI"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-07 11:27:22 PM"/>
+        <attribute name="created" value="SFVBV0VJO0RFU0tUT1AtMTlHUjBVTDsyMDI2LTEyLTA3OzEwOjU1OjQ5IFBNOzI3OTA="/>
+        <attribute name="edited" value="SFVBV0VJO0RFU0tUT1AtMTlHUjBVTDsyMDI2LTEyLTA3OzExOjI3OjIyIFBNOzE7Mjg4OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="choice" type="Integer" array="False" size=""/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="bal" type="Real" array="True" size="100"/>
+            <assign variable="n" expression="0"/>
+            <output expression="&quot;Achaalsan dans: &quot;&amp;n" newline="True"/>
+            <do expression="choice&lt;&gt;0">
+                <output expression="&quot;===== HADGALAMJIIN DANS =====&quot;" newline="True"/>
+                <output expression="&quot;1 Dans nemeh, 2 Harah, 3 Haih, 4 Orlogo, 5 Zarlaga, 6 Huu, 7 Erembeleh, 0 Garah&quot;" newline="True"/>
+                <input variable="choice"/>
+                <if expression="choice=1">
+                    <then>
+                        <output expression="&quot;dans nemeh&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="choice=2">
+                            <then>
+                                <output expression="&quot;Buh dansig harah&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="choice=3">
+                                    <then>
+                                        <output expression="&quot;Dugaaraar haih&quot;" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="choice=4">
+                                            <then>
+                                                <output expression="&quot;Orlogo hiih&quot;" newline="True"/>
+                                            </then>
+                                            <else>
+                                                <if expression="choice=5">
+                                                    <then>
+                                                        <output expression="&quot;Zarlaga gargah&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <if expression="choice=6">
+                                                            <then>
+                                                                <output expression="&quot;Niilmel huu tootsoh&quot;" newline="True"/>
+                                                            </then>
+                                                            <else>
+                                                                <if expression="choice=7">
+                                                                    <then>
+                                                                        <call expression="SortByBalance(bal, n)"/>
+                                                                    </then>
+                                                                    <else>
+                                                                        <if expression="choice=0">
+                                                                            <then>
+                                                                                <output expression="&quot;Hadgallaa. Bayartai!&quot;" newline="True"/>
+                                                                            </then>
+                                                                            <else/>
+                                                                        </if>
+                                                                    </else>
+                                                                </if>
+                                                            </else>
+                                                        </if>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </do>
+        </body>
+    </function>
+    <function name="SortByBalance" type="None" variable="">
+        <parameters>
+            <parameter name="bal" type="Real" array="True"/>
+            <parameter name="n" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="i, j" type="Integer" array="False" size=""/>
+            <declare name="temp" type="Real" array="False" size=""/>
+            <for variable="i" start="0" end="n-2" direction="inc" step="1">
+                <for variable="j" start="0" end="n-2-i" direction="inc" step="1">
+                    <if expression="bal[j] &lt; bal[j + 1]">
+                        <then>
+                            <assign variable="temp" expression="bal[j]"/>
+                            <assign variable="bal[j]" expression="bal[j + 1]"/>
+                            <assign variable="bal[j + 1]" expression="temp"/>
+                        </then>
+                        <else/>
+                    </if>
+                </for>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
