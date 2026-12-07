@@ -68,7 +68,7 @@ data/accounts.txt: нэг мөрөнд нэг данс, зайгаар тусг�
 
 Файлын бүтэц
 
-main.c · design.fprg · design.png · tests.md · AI_LOG.md · data/
+`main.c` · `design.fprg` · `design.png` (цэс) · `design_sort.png` (эрэмбэ) · `tests.md` · `AI_LOG.md` · `data/`
 
 Бичлэгийн холбоос
 
