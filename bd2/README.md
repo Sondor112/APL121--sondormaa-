@@ -72,4 +72,4 @@ data/accounts.txt: нэг мөрөнд нэг данс, зайгаар тусг�
 
 Бичлэгийн холбоос
 
-< холбоос>
+< [холбоос](https://drive.google.com/file/d/1pQBdA91GTJ4nSGYxsguRBe5gEvYsHS1B/view?usp=sharing)>
